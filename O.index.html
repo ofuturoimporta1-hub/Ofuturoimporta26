@@ -90,68 +90,68 @@
 
     <!-- HEADER / NAVIGATION -->
     <header class="bg-white/95 backdrop-blur-md border-b border-brand-pastel/30 sticky top-0 z-40 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
             
             <!-- Logo Oficial da Marca -->
-            <div class="flex items-center gap-3 cursor-pointer select-none" onclick="switchTab('vagas')">
+            <div class="flex items-center gap-3 cursor-pointer select-none flex-shrink-0" onclick="switchTab('vagas')">
                 <div class="w-12 h-12 gradient-brand rounded-2xl flex items-center justify-center text-white shadow-lg shadow-brand-deep/20 ring-2 ring-brand-pastel/40">
                     <i class="fa-solid fa-graduation-cap text-2xl"></i>
                 </div>
                 <div>
                     <div class="flex items-center gap-1">
-                        <span class="text-xl font-extrabold tracking-tight text-brand-deep">O FUTURO</span>
-                        <span class="text-xl font-extrabold tracking-tight text-brand-vibrant">IMPORTA!</span>
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-deep">O FUTURO</span>
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-vibrant">IMPORTA!</span>
                     </div>
                     <span class="block text-[10px] uppercase tracking-widest font-bold text-brand-intense -mt-1">Transformando Caminhos</span>
                 </div>
             </div>
 
             <!-- Nav Items (Desktop) -->
-            <nav class="hidden md:flex items-center gap-1 bg-brand-offwhite p-1.5 rounded-full border border-brand-pastel/40">
-                <button onclick="switchTab('vagas')" id="nav-vagas" class="nav-btn px-5 py-2 rounded-full text-sm font-bold transition-all duration-200 text-white gradient-brand shadow-sm">
-                    <i class="fa-solid fa-briefcase mr-2"></i>Feed de Vagas
+            <nav class="hidden lg:flex items-center gap-1 bg-brand-offwhite p-1.5 rounded-full border border-brand-pastel/40">
+                <button onclick="switchTab('vagas')" id="nav-vagas" class="nav-btn px-4 py-2 rounded-full text-xs xl:text-sm font-bold transition-all duration-200 text-white gradient-brand shadow-sm whitespace-nowrap">
+                    <i class="fa-solid fa-briefcase mr-1.5"></i>Feed de Vagas
                 </button>
-                <button onclick="switchTab('curriculo')" id="nav-curriculo" class="nav-btn px-5 py-2 rounded-full text-sm font-semibold text-brand-plum hover:text-brand-vibrant transition-all duration-200">
-                    <i class="fa-solid fa-file-invoice mr-2"></i>Gerador de CV
+                <button onclick="switchTab('curriculo')" id="nav-curriculo" class="nav-btn px-4 py-2 rounded-full text-xs xl:text-sm font-semibold text-brand-plum hover:text-brand-vibrant transition-all duration-200 whitespace-nowrap">
+                    <i class="fa-solid fa-file-invoice mr-1.5"></i>Gerador de CV
                 </button>
-                <button onclick="switchTab('cursos')" id="nav-cursos" class="nav-btn px-5 py-2 rounded-full text-sm font-semibold text-brand-plum hover:text-brand-vibrant transition-all duration-200">
-                    <i class="fa-solid fa-graduation-cap mr-2"></i>Cursos Grátis
+                <button onclick="switchTab('cursos')" id="nav-cursos" class="nav-btn px-4 py-2 rounded-full text-xs xl:text-sm font-semibold text-brand-plum hover:text-brand-vibrant transition-all duration-200 whitespace-nowrap">
+                    <i class="fa-solid fa-graduation-cap mr-1.5"></i>Cursos Grátis
                 </button>
-                <button onclick="switchTab('sobre')" id="nav-sobre" class="nav-btn px-5 py-2 rounded-full text-sm font-semibold text-brand-plum hover:text-brand-vibrant transition-all duration-200">
-                    <i class="fa-solid fa-heart mr-2"></i>Sobre Nós
+                <button onclick="switchTab('sobre')" id="nav-sobre" class="nav-btn px-4 py-2 rounded-full text-xs xl:text-sm font-semibold text-brand-plum hover:text-brand-vibrant transition-all duration-200 whitespace-nowrap">
+                    <i class="fa-solid fa-heart mr-1.5"></i>Sobre Nós
                 </button>
-                <button onclick="switchTab('admin')" id="nav-admin" class="nav-btn hidden px-5 py-2 rounded-full text-sm font-extrabold text-amber-700 bg-amber-50 hover:bg-amber-100 transition-all duration-200 border border-amber-200">
-                    <i class="fa-solid fa-shield-halved mr-2"></i>Painel Admin
+                <button onclick="switchTab('admin')" id="nav-admin" class="nav-btn hidden px-4 py-2 rounded-full text-xs font-extrabold text-amber-700 bg-amber-50 hover:bg-amber-100 transition-all duration-200 border border-amber-200 whitespace-nowrap">
+                    <i class="fa-solid fa-shield-halved mr-1.5"></i>Painel Admin
                 </button>
             </nav>
 
             <!-- User Auth Actions -->
-            <div class="flex items-center gap-3">
+            <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
                 <!-- Logged Out View -->
                 <div id="auth-logged-out" class="flex items-center gap-2">
-                    <button onclick="openModal('login-modal')" class="px-4 py-2 text-sm font-bold text-brand-deep hover:text-brand-vibrant transition">
+                    <button onclick="openModal('login-modal')" class="px-3 sm:px-4 py-2 text-xs sm:text-sm font-bold text-brand-deep hover:text-brand-vibrant transition">
                         Entrar
                     </button>
-                    <button onclick="openModal('register-modal')" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white gradient-brand hover:opacity-95 shadow-md shadow-brand-deep/20 transition">
+                    <button onclick="openModal('register-modal')" class="px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white gradient-brand hover:opacity-95 shadow-md shadow-brand-deep/20 transition">
                         Cadastrar
                     </button>
                 </div>
 
                 <!-- Logged In View -->
-                <div id="auth-logged-in" class="hidden flex items-center gap-3">
-                    <div class="flex items-center gap-2 bg-brand-offwhite pl-3 pr-4 py-1.5 rounded-full border border-brand-pastel/40">
+                <div id="auth-logged-in" class="hidden flex items-center gap-2 sm:gap-3">
+                    <div class="flex items-center gap-2 bg-brand-offwhite pl-2.5 pr-3 py-1.5 rounded-full border border-brand-pastel/40">
                         <div id="user-avatar" class="w-8 h-8 rounded-full bg-brand-deep text-white font-bold flex items-center justify-center text-xs shadow">
                             U
                         </div>
-                        <div class="text-left leading-tight">
+                        <div class="text-left leading-tight hidden sm:block">
                             <span id="user-name-display" class="block text-xs font-bold text-brand-plum max-w-[120px] truncate">Usuário</span>
                             <span id="user-badge" class="block text-[10px] text-brand-vibrant font-extrabold uppercase">Candidato</span>
                         </div>
                     </div>
 
                     <!-- Post Button Visible strictly for Admin or Company -->
-                    <button id="btn-post-job" onclick="openModal('post-job-modal')" class="hidden px-4 py-2 bg-brand-vibrant hover:bg-brand-deep text-white text-xs font-bold rounded-xl shadow transition items-center gap-1.5">
-                        <i class="fa-solid fa-plus"></i> Postar Vaga
+                    <button id="btn-post-job" onclick="openModal('post-job-modal')" class="hidden px-3.5 py-2 bg-brand-vibrant hover:bg-brand-deep text-white text-xs font-bold rounded-xl shadow transition items-center gap-1.5">
+                        <i class="fa-solid fa-plus"></i> <span class="hidden sm:inline">Postar Vaga</span>
                     </button>
 
                     <button onclick="logout()" title="Sair da Conta" class="w-9 h-9 flex items-center justify-center text-slate-400 hover:text-red-500 hover:bg-red-50 rounded-full transition">
@@ -160,14 +160,14 @@
                 </div>
 
                 <!-- Mobile Menu Button -->
-                <button onclick="toggleMobileMenu()" class="md:hidden text-brand-deep text-xl p-2 focus:outline-none">
+                <button onclick="toggleMobileMenu()" class="lg:hidden text-brand-deep text-xl p-2 focus:outline-none">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
         </div>
 
         <!-- Mobile Nav Menu -->
-        <div id="mobile-menu" class="hidden md:hidden border-t border-brand-pastel/30 bg-white px-4 py-4 flex-col gap-2">
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-brand-pastel/30 bg-white px-4 py-4 flex-col gap-2">
             <button onclick="switchTab('vagas'); toggleMobileMenu()" class="w-full text-left px-4 py-2.5 rounded-xl text-brand-plum font-semibold hover:bg-brand-offwhite flex items-center gap-2">
                 <i class="fa-solid fa-briefcase text-brand-vibrant w-5"></i> Feed de Vagas
             </button>
@@ -189,7 +189,7 @@
     <!-- MAIN CONTENT -->
     <main class="flex-grow">
         
-        <!-- ==================== TAB: VAGAS (FEED LINKEDIN STYLE) ==================== -->
+        <!-- ==================== TAB: VAGAS (FEED LINKEDIN/FACEBOOK STYLE) ==================== -->
         <section id="tab-vagas" class="tab-content py-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <!-- Hero Banner Oficial -->
@@ -219,12 +219,12 @@
                 </div>
             </div>
 
-            <!-- Main Layout with LinkedIn Feed Style -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Main Layout with Social Feed Style -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 
                 <!-- Left Column: Search & Filters -->
                 <div class="lg:col-span-4 space-y-6">
-                    <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-pastel/30 space-y-4 sticky top-24">
+                    <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-pastel/30 space-y-4 lg:sticky lg:top-24">
                         <h3 class="font-extrabold text-brand-plum text-base border-b border-brand-pastel/30 pb-3 flex items-center gap-2">
                             <i class="fa-solid fa-filter text-brand-vibrant"></i> Filtrar Oportunidades
                         </h3>
@@ -286,34 +286,44 @@
                     </div>
                 </div>
 
-                <!-- Right Column: Posts Feed (LinkedIn Style) -->
-                <div class="lg:col-span-8 space-y-6">
+                <!-- Right Column: Posts Feed (LinkedIn / Facebook Style) -->
+                <div class="lg:col-span-8 space-y-5">
                     
-                    <!-- Post Prompt Box (Visible for Admin / Company) -->
-                    <div id="company-post-prompt" class="hidden bg-white rounded-2xl p-4 shadow-sm border border-brand-pastel/40 flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full gradient-brand text-white font-black flex items-center justify-center text-sm flex-shrink-0">
-                            <i class="fa-solid fa-building"></i>
+                    <!-- LinkedIn/Facebook Style Composer Box (Visible for Admin / Company) -->
+                    <div id="company-post-prompt" class="hidden bg-white rounded-2xl p-4 shadow-sm border border-brand-pastel/40 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <div id="composer-avatar" class="w-11 h-11 rounded-full gradient-brand text-white font-black flex items-center justify-center text-sm flex-shrink-0 shadow-sm">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <button onclick="openPostModalWithFocus('text')" class="w-full text-left bg-brand-offwhite hover:bg-brand-lightPink/60 text-slate-500 font-semibold text-xs sm:text-sm px-4 py-3 rounded-full border border-brand-pastel/50 transition">
+                                Começar uma publicação de vaga...
+                            </button>
                         </div>
-                        <button onclick="openModal('post-job-modal')" class="w-full text-left bg-brand-offwhite hover:bg-brand-lightPink/50 text-slate-500 font-semibold text-xs px-4 py-3 rounded-full border border-brand-pastel/40 transition">
-                            Anunciar uma nova vaga de emprego para candidatos de todo o Brasil...
-                        </button>
+                        <div class="flex items-center justify-around pt-2 border-t border-brand-pastel/20">
+                            <button onclick="openPostModalWithFocus('image')" class="flex items-center gap-2 px-3 py-2 rounded-xl hover:bg-brand-offwhite text-xs font-bold text-slate-600 transition">
+                                <i class="fa-regular fa-image text-blue-500 text-base"></i> Foto / Arte da Vaga
+                            </button>
+                            <button onclick="openPostModalWithFocus('job')" class="flex items-center gap-2 px-3 py-2 rounded-xl hover:bg-brand-offwhite text-xs font-bold text-slate-600 transition">
+                                <i class="fa-solid fa-briefcase text-brand-vibrant text-base"></i> Anunciar Vaga
+                            </button>
+                            <button onclick="openPostModalWithFocus('urgent')" class="flex items-center gap-2 px-3 py-2 rounded-xl hover:bg-brand-offwhite text-xs font-bold text-slate-600 transition">
+                                <i class="fa-solid fa-bolt text-amber-500 text-base"></i> Contratação Urgente
+                            </button>
+                        </div>
                     </div>
 
-                    <!-- Candidate Notice -->
-                    <div id="candidate-feed-notice" class="bg-brand-offwhite border border-brand-pastel/60 rounded-2xl p-4 flex items-center justify-between">
-                        <div class="flex items-center gap-3">
-                            <i class="fa-solid fa-shield-cat text-brand-vibrant text-xl"></i>
-                            <div>
-                                <h4 class="text-xs font-extrabold text-brand-plum">Feed Oficial de Oportunidades</h4>
-                                <p class="text-[11px] text-slate-600">Postagens verificadas por empresas parceiras e pela administração.</p>
-                            </div>
+                    <!-- Feed Header & Sort Bar -->
+                    <div class="flex items-center justify-between gap-3">
+                        <div class="h-px bg-brand-pastel/40 flex-grow"></div>
+                        <div class="flex items-center gap-2 text-[11px] text-slate-500 font-semibold whitespace-nowrap">
+                            <span>Feed Oficial:</span>
+                            <span id="job-count-badge" class="bg-brand-lightPink text-brand-deep font-extrabold px-2.5 py-0.5 rounded-full border border-brand-pastel">0 publicações</span>
                         </div>
-                        <span id="job-count-badge" class="text-xs bg-brand-lightPink text-brand-deep font-extrabold px-3 py-1 rounded-full border border-brand-pastel">0 vagas</span>
                     </div>
 
                     <!-- Feed Container -->
-                    <div id="jobs-container" class="space-y-6">
-                        <!-- LinkedIn-like Job Cards Rendered Dynamically -->
+                    <div id="jobs-container" class="space-y-5">
+                        <!-- LinkedIn/Facebook Job Cards Rendered Dynamically -->
                     </div>
 
                     <div id="no-jobs-msg" class="hidden text-center py-16 bg-white rounded-3xl border border-dashed border-brand-pastel">
@@ -418,7 +428,7 @@
                 <p class="text-slate-600 text-sm">Monte um currículo moderno no padrão oficial da plataforma O Futuro Importa! e faça o download em PDF.</p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 <!-- Form Column -->
                 <div class="lg:col-span-6 bg-white p-6 rounded-2xl shadow-sm border border-brand-pastel/40 space-y-5">
                     <h2 class="text-lg font-bold text-brand-deep border-b pb-2 border-brand-pastel/30 flex items-center gap-2">
@@ -551,13 +561,13 @@
                 <p class="text-slate-600 text-sm mt-1">Principais instituições brasileiras para aperfeiçoar seu currículo gratuitamente.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="courses-grid">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch" id="courses-grid">
                 <!-- Rendered dynamically -->
             </div>
         </section>
 
         <!-- ==================== TAB: SOBRE NÓS ==================== -->
-        <section id="tab-sobre" class="tab-content hidden py-12 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <section id="tab-sobre" class="tab-content hidden py-12 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="w-20 h-20 gradient-brand text-white rounded-3xl flex items-center justify-center text-3xl mx-auto mb-6 shadow-xl shadow-brand-deep/20">
                 <i class="fa-solid fa-graduation-cap"></i>
             </div>
@@ -569,21 +579,50 @@
                 Orientação, oportunidades e apoio para você construir um futuro melhor! Nossa missão é conectar candidatos e empresas parceiras em todas as regiões do Brasil de forma rápida, acessível e sem custos.
             </p>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
-                <div class="p-6 bg-white rounded-2xl border border-brand-pastel/40 shadow-sm">
-                    <i class="fa-solid fa-compass text-brand-vibrant text-2xl mb-3"></i>
-                    <h3 class="font-extrabold text-brand-plum mb-1">Orientação</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">Gerador de currículos e apoio na preparação para o mercado.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left items-stretch mb-8">
+                <div class="h-full flex flex-col justify-between p-6 bg-white rounded-2xl border border-brand-pastel/40 shadow-sm">
+                    <div>
+                        <i class="fa-solid fa-compass text-brand-vibrant text-2xl mb-3"></i>
+                        <h3 class="font-extrabold text-brand-plum mb-1">Orientação</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">Gerador de currículos e apoio na preparação para o mercado.</p>
+                    </div>
                 </div>
-                <div class="p-6 bg-white rounded-2xl border border-brand-pastel/40 shadow-sm">
-                    <i class="fa-solid fa-briefcase text-brand-deep text-2xl mb-3"></i>
-                    <h3 class="font-extrabold text-brand-plum mb-1">Oportunidades</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">Feed de vagas estilo rede social com envio por WhatsApp e E-mail.</p>
+                <div class="h-full flex flex-col justify-between p-6 bg-white rounded-2xl border border-brand-pastel/40 shadow-sm">
+                    <div>
+                        <i class="fa-solid fa-briefcase text-brand-deep text-2xl mb-3"></i>
+                        <h3 class="font-extrabold text-brand-plum mb-1">Oportunidades</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">Feed de vagas estilo rede social com envio por WhatsApp e E-mail.</p>
+                    </div>
                 </div>
-                <div class="p-6 bg-white rounded-2xl border border-brand-pastel/40 shadow-sm">
-                    <i class="fa-solid fa-hands-holding-child text-brand-intense text-2xl mb-3"></i>
-                    <h3 class="font-extrabold text-brand-plum mb-1">Apoio Social</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">Acesso facilitado às maiores plataformas de cursos online do país.</p>
+                <div class="h-full flex flex-col justify-between p-6 bg-white rounded-2xl border border-brand-pastel/40 shadow-sm">
+                    <div>
+                        <i class="fa-solid fa-hands-holding-child text-brand-intense text-2xl mb-3"></i>
+                        <h3 class="font-extrabold text-brand-plum mb-1">Apoio Social</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">Acesso facilitado às maiores plataformas de cursos online do país.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Canais Oficiais de Contato -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-brand-pastel/40 shadow-sm">
+                <h2 class="text-lg sm:text-xl font-black text-brand-plum mb-1">Canais Oficiais de Contato</h2>
+                <p class="text-xs sm:text-sm text-slate-600 mb-5">Fale com nossa equipe para parcerias, divulgação de vagas ou suporte.</p>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                    <a href="mailto:ofuturoimporta1@gmail.com" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl bg-brand-offwhite hover:bg-brand-lightPink border border-brand-pastel/60 text-brand-plum font-bold text-xs sm:text-sm transition">
+                        <i class="fa-solid fa-envelope text-brand-vibrant text-base"></i>
+                        <span>ofuturoimporta1@gmail.com</span>
+                    </a>
+
+                    <button type="button" onclick="copyContactEmail()" class="inline-flex items-center gap-2 px-4 py-3 rounded-2xl bg-white hover:bg-brand-offwhite border border-brand-pastel/60 text-brand-deep font-bold text-xs transition" title="Copiar e-mail">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>Copiar E-mail</span>
+                    </button>
+
+                    <a href="https://instagram.com/ofuturoimporta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl gradient-brand text-white hover:opacity-95 font-bold text-xs sm:text-sm shadow transition">
+                        <i class="fa-brands fa-instagram text-base"></i>
+                        <span>@ofuturoimporta</span>
+                    </a>
                 </div>
             </div>
         </section>
@@ -591,19 +630,40 @@
 
     <!-- FOOTER -->
     <footer class="bg-brand-plum text-brand-pastel py-10 border-t border-brand-deep mt-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6">
-            <div>
-                <div class="flex items-center justify-center md:justify-start gap-2 text-white font-extrabold text-lg mb-1">
-                    <i class="fa-solid fa-graduation-cap text-brand-pastel"></i> O FUTURO IMPORTA!
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start text-center md:text-left pb-8 border-b border-white/10">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-2 text-white font-extrabold text-lg mb-1">
+                        <i class="fa-solid fa-graduation-cap text-brand-pastel"></i> O FUTURO IMPORTA!
+                    </div>
+                    <p class="text-xs text-brand-pastel/80">TRANSFORMANDO CAMINHOS — Orientação, oportunidades e apoio.</p>
                 </div>
-                <p class="text-xs text-brand-pastel/80">TRANSFORMANDO CAMINHOS — Orientação, oportunidades e apoio.</p>
-                <p class="text-[11px] text-slate-400 mt-1">© 2026 O Futuro Importa! Todos os direitos reservados.</p>
+
+                <div class="flex flex-col items-center md:items-start gap-2 text-xs font-semibold">
+                    <span class="text-[11px] uppercase tracking-wider font-extrabold text-white/90 mb-0.5">Navegação</span>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2">
+                        <button onclick="switchTab('vagas')" class="hover:text-white transition">Feed de Vagas</button>
+                        <button onclick="switchTab('curriculo')" class="hover:text-white transition">Gerador CV</button>
+                        <button onclick="switchTab('cursos')" class="hover:text-white transition">Cursos</button>
+                        <button onclick="switchTab('sobre')" class="hover:text-white transition">Sobre Nós</button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end gap-2 text-xs font-semibold">
+                    <span class="text-[11px] uppercase tracking-wider font-extrabold text-white/90 mb-0.5">Contato Oficial</span>
+                    <a href="mailto:ofuturoimporta1@gmail.com" class="inline-flex items-center gap-2 hover:text-white transition">
+                        <i class="fa-solid fa-envelope text-brand-pastel"></i>
+                        <span>ofuturoimporta1@gmail.com</span>
+                    </a>
+                    <a href="https://instagram.com/ofuturoimporta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-white transition">
+                        <i class="fa-brands fa-instagram text-brand-pastel"></i>
+                        <span>@ofuturoimporta</span>
+                    </a>
+                </div>
             </div>
-            <div class="flex gap-6 text-xs font-semibold">
-                <button onclick="switchTab('vagas')" class="hover:text-white transition">Feed de Vagas</button>
-                <button onclick="switchTab('curriculo')" class="hover:text-white transition">Gerador CV</button>
-                <button onclick="switchTab('cursos')" class="hover:text-white transition">Cursos</button>
-                <button onclick="switchTab('sobre')" class="hover:text-white transition">Sobre Nós</button>
+
+            <div class="pt-6 text-center text-[11px] text-slate-400">
+                © 2026 O Futuro Importa! Todos os direitos reservados.
             </div>
         </div>
     </footer>
@@ -616,7 +676,7 @@
             <div class="p-6 bg-brand-offwhite border-b border-brand-pastel/30 flex justify-between items-center">
                 <div>
                     <h3 class="text-lg font-black text-brand-plum">Acessar a Plataforma</h3>
-                    <p class="text-xs text-slate-500">Entre com sua conta (Admin ou Candidato)</p>
+                    <p class="text-xs text-slate-500">Entre com sua conta (Admin, Empresa ou Candidato)</p>
                 </div>
                 <button onclick="closeModal('login-modal')" class="text-slate-400 hover:text-brand-plum text-lg">
                     <i class="fa-solid fa-xmark"></i>
@@ -654,10 +714,10 @@
             <!-- Profile Switcher Tabs -->
             <div class="p-6 pb-0">
                 <div class="grid grid-cols-2 gap-2 p-1.5 bg-brand-offwhite rounded-2xl border border-brand-pastel/40">
-                    <button id="tab-btn-candidate" onclick="toggleRegisterType('candidato')" class="py-2.5 text-xs font-extrabold rounded-xl transition gradient-brand text-white shadow-md">
+                    <button type="button" id="tab-btn-candidate" onclick="toggleRegisterType('candidato')" class="py-2.5 text-xs font-extrabold rounded-xl transition gradient-brand text-white shadow-md">
                         <i class="fa-solid fa-user mr-1.5"></i> Sou Candidato
                     </button>
-                    <button id="tab-btn-company" onclick="toggleRegisterType('empresa')" class="py-2.5 text-xs font-extrabold rounded-xl transition text-brand-plum hover:text-brand-vibrant">
+                    <button type="button" id="tab-btn-company" onclick="toggleRegisterType('empresa')" class="py-2.5 text-xs font-extrabold rounded-xl transition text-brand-plum hover:text-brand-vibrant">
                         <i class="fa-solid fa-building mr-1.5"></i> Empresa Parceira
                     </button>
                 </div>
@@ -697,7 +757,7 @@
                         <input type="text" id="cand-city" required placeholder="Cidade" class="w-full px-3 py-2 bg-brand-offwhite border rounded-lg text-sm outline-none">
                         <select id="cand-state" required class="w-full px-3 py-2 bg-brand-offwhite border rounded-lg text-sm outline-none">
                             <option value="">UF</option>
-                            <option value="SP">SP</option><option value="RJ">RJ</option><option value="MG">MG</option><option value="BA">BA</option><option value="RS">RS</option><option value="PR">PR</option><option value="DF">DF</option>
+                            <option value="AC">AC</option><option value="AL">AL</option><option value="AP">AP</option><option value="AM">AM</option><option value="BA">BA</option><option value="CE">CE</option><option value="DF">DF</option><option value="ES">ES</option><option value="GO">GO</option><option value="MA">MA</option><option value="MT">MT</option><option value="MS">MS</option><option value="MG">MG</option><option value="PA">PA</option><option value="PB">PB</option><option value="PR">PR</option><option value="PE">PE</option><option value="PI">PI</option><option value="RJ">RJ</option><option value="RN">RN</option><option value="RS">RS</option><option value="RO">RO</option><option value="RR">Roraima</option><option value="SC">SC</option><option value="SP">SP</option><option value="SE">SE</option><option value="TO">TO</option>
                         </select>
                     </div>
                 </div>
@@ -800,90 +860,113 @@
         </div>
     </div>
 
-    <!-- POST JOB MODAL (LinkedIn Style Options) -->
+    <!-- POST JOB MODAL (LinkedIn / Facebook Composer Style) -->
     <div id="post-job-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto">
         <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl border border-brand-pastel/30 overflow-hidden my-8">
-            <div class="p-6 bg-brand-offwhite border-b border-brand-pastel/30 flex justify-between items-center">
-                <div>
-                    <h3 class="text-lg font-black text-brand-plum">Publicar Oportunidade no Feed</h3>
-                    <p class="text-xs text-slate-500">Crie uma postagem de vaga idêntica ao estilo LinkedIn</p>
+            <!-- Modal Header -->
+            <div class="p-5 bg-brand-offwhite border-b border-brand-pastel/30 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <div id="modal-author-avatar" class="w-10 h-10 rounded-full gradient-brand text-white font-black flex items-center justify-center text-sm shadow">
+                        E
+                    </div>
+                    <div>
+                        <h3 id="modal-author-name" class="text-sm font-black text-brand-plum">Criar Publicação</h3>
+                        <span class="inline-flex items-center gap-1 text-[10px] font-bold text-brand-vibrant bg-brand-lightPink px-2 py-0.5 rounded-full">
+                            <i class="fa-solid fa-earth-americas"></i> Público no Feed O Futuro Importa!
+                        </span>
+                    </div>
                 </div>
-                <button onclick="closeModal('post-job-modal')" class="text-slate-400 hover:text-brand-plum text-lg">
+                <button onclick="closeModal('post-job-modal')" class="w-8 h-8 rounded-full bg-white hover:bg-brand-lightPink text-slate-500 hover:text-brand-plum flex items-center justify-center transition">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
+
             <form onsubmit="handlePostJob(event)" class="p-6 space-y-4">
+                <!-- Social Post Text -->
                 <div>
-                    <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Título do Cargo / Vaga *</label>
-                    <input type="text" id="job-title-input" required placeholder="Ex: Desenvolvedor Web / Assistente Comercial" class="w-full px-3 py-2 border rounded-lg text-sm outline-none">
+                    <textarea id="job-desc-input" required rows="3" placeholder="Sobre o que você quer falar? Escreva a apresentação da vaga, benefícios, cultura da empresa..." class="w-full px-3 py-2 bg-transparent border-0 text-sm text-brand-plum placeholder:text-slate-400 focus:ring-0 outline-none resize-none"></textarea>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                    <div>
-                        <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Estado (UF) *</label>
-                        <select id="job-state-input" required class="w-full px-3 py-2 border rounded-lg text-sm outline-none">
-                            <option value="SP">SP</option><option value="RJ">RJ</option><option value="MG">MG</option><option value="BA">BA</option><option value="RS">RS</option><option value="PR">PR</option><option value="PE">PE</option><option value="CE">CE</option><option value="DF">DF</option><option value="Remoto">Remoto</option>
-                        </select>
+                <!-- Image Attachment Preview -->
+                <div id="job-image-preview-wrapper" class="hidden relative rounded-2xl overflow-hidden border border-brand-pastel/40 bg-brand-offwhite">
+                    <img id="job-image-preview" src="" alt="Prévia da arte da vaga" class="w-full max-h-60 object-cover">
+                    <button type="button" onclick="removeJobImage()" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-slate-900/75 text-white hover:bg-red-600 flex items-center justify-center text-xs transition">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Structured Job Card Box inside Composer -->
+                <div class="bg-brand-offwhite p-4 rounded-2xl border border-brand-pastel/50 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-extrabold text-brand-deep uppercase tracking-wider flex items-center gap-1.5">
+                            <i class="fa-solid fa-briefcase text-brand-vibrant"></i> Detalhes da Vaga
+                        </span>
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer text-[11px] font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full">
+                            <input type="checkbox" id="job-urgent-input" class="rounded text-amber-600 focus:ring-0">
+                            <span>Contratação Urgente</span>
+                        </label>
                     </div>
+
                     <div>
-                        <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Modalidade *</label>
-                        <select id="job-modality-input" required class="w-full px-3 py-2 border rounded-lg text-sm outline-none">
+                        <input type="text" id="job-title-input" required placeholder="Título do Cargo / Vaga * (Ex: Assistente Comercial)" class="w-full px-3 py-2 bg-white border border-brand-pastel/40 rounded-xl text-xs font-semibold outline-none focus:ring-2 focus:ring-brand-vibrant">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                        <select id="job-state-input" required class="w-full px-3 py-2 bg-white border border-brand-pastel/40 rounded-xl text-xs outline-none">
+                            <option value="AC">AC</option><option value="AL">AL</option><option value="AP">AP</option><option value="AM">AM</option><option value="BA">BA</option><option value="CE">CE</option><option value="DF">DF</option><option value="ES">ES</option><option value="GO">GO</option><option value="MA">MA</option><option value="MT">MT</option><option value="MS">MS</option><option value="MG">MG</option><option value="PA">PA</option><option value="PB">PB</option><option value="PR">PR</option><option value="PE">PE</option><option value="PI">PI</option><option value="RJ">RJ</option><option value="RN">RN</option><option value="RS">RS</option><option value="RO">RO</option><option value="RR">RR</option><option value="SC">SC</option><option value="SP" selected>SP</option><option value="SE">SE</option><option value="TO">TO</option><option value="Remoto">Remoto</option>
+                        </select>
+                        <select id="job-modality-input" required class="w-full px-3 py-2 bg-white border border-brand-pastel/40 rounded-xl text-xs outline-none">
                             <option value="Presencial">Presencial</option>
                             <option value="Remoto">Remoto</option>
                             <option value="Híbrido">Híbrido</option>
                         </select>
-                    </div>
-                    <div>
-                        <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Nível *</label>
-                        <select id="job-level-input" required class="w-full px-3 py-2 border rounded-lg text-sm outline-none">
+                        <select id="job-level-input" required class="w-full px-3 py-2 bg-white border border-brand-pastel/40 rounded-xl text-xs outline-none">
+                            <option value="Jovem Aprendiz">Jovem Aprendiz</option>
                             <option value="Estágio">Estágio</option>
-                            <option value="Júnior">Júnior</option>
+                            <option value="Júnior" selected>Júnior</option>
                             <option value="Pleno">Pleno</option>
                             <option value="Sênior">Sênior</option>
                         </select>
                     </div>
-                </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div>
-                        <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Cidade *</label>
-                        <input type="text" id="job-city-input" required placeholder="Ex: Campinas" class="w-full px-3 py-2 border rounded-lg text-sm outline-none">
-                    </div>
-                    <div>
-                        <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Salário</label>
-                        <input type="text" id="job-salary-input" placeholder="Ex: R$ 2.500 / mês" class="w-full px-3 py-2 border rounded-lg text-sm outline-none">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <input type="text" id="job-city-input" required placeholder="Cidade * (Ex: Piraí / São Paulo)" class="w-full px-3 py-2 bg-white border border-brand-pastel/40 rounded-xl text-xs outline-none">
+                        <input type="text" id="job-salary-input" placeholder="Salário (Ex: R$ 2.500 / mês)" class="w-full px-3 py-2 bg-white border border-brand-pastel/40 rounded-xl text-xs outline-none">
                     </div>
                 </div>
 
-                <div>
-                    <label class="block text-xs font-bold text-brand-plum uppercase mb-1">Texto da Publicação / Descrição da Vaga *</label>
-                    <textarea id="job-desc-input" required rows="3" placeholder="Escreva o texto do post detalhando as responsabilidades, requisitos e diferenciais da vaga..." class="w-full px-3 py-2 border rounded-lg text-sm outline-none"></textarea>
-                </div>
-
-                <!-- Flexible Contact Channels for Candidatos -->
-                <div class="border-t pt-4 border-brand-pastel/30 space-y-3">
-                    <span class="block text-xs font-extrabold text-brand-vibrant uppercase tracking-wider">Canais de Recebimento de Currículo</span>
+                <!-- Flexible Contact Channels -->
+                <div class="space-y-2.5">
+                    <span class="block text-[11px] font-extrabold text-brand-vibrant uppercase tracking-wider">Canais de Recebimento de Currículo</span>
                     
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <div>
-                            <label class="block text-[11px] font-bold text-slate-600 mb-1"><i class="fa-brands fa-whatsapp text-emerald-600 mr-1"></i> WhatsApp para Envio</label>
-                            <input type="text" id="job-whatsapp-input" oninput="maskPhone(this)" placeholder="(11) 99999-9999" class="w-full px-3 py-2 border rounded-lg text-xs outline-none">
+                            <input type="text" id="job-whatsapp-input" oninput="maskPhone(this)" placeholder="WhatsApp: (11) 99999-9999" class="w-full px-3 py-2 bg-brand-offwhite border border-brand-pastel/40 rounded-xl text-xs outline-none">
                         </div>
                         <div>
-                            <label class="block text-[11px] font-bold text-slate-600 mb-1"><i class="fa-solid fa-envelope text-brand-vibrant mr-1"></i> E-mail para Envio</label>
-                            <input type="email" id="job-contact-email-input" placeholder="recrutamento@empresa.com" class="w-full px-3 py-2 border rounded-lg text-xs outline-none">
+                            <input type="email" id="job-contact-email-input" placeholder="E-mail: recrutamento@empresa.com" class="w-full px-3 py-2 bg-brand-offwhite border border-brand-pastel/40 rounded-xl text-xs outline-none">
                         </div>
                     </div>
                     
-                    <div class="flex items-center gap-2">
+                    <div class="flex items-center gap-2 pt-1">
                         <input type="checkbox" id="job-allow-platform" checked class="w-4 h-4 text-brand-vibrant rounded border-slate-300 focus:ring-brand-vibrant">
-                        <label for="job-allow-platform" class="text-xs font-bold text-brand-plum">Permitir candidatura direta pela Plataforma O Futuro Importa!</label>
+                        <label for="job-allow-platform" class="text-xs font-bold text-brand-plum">Permitir candidatura direta pela Plataforma</label>
                     </div>
                 </div>
 
-                <button type="submit" class="w-full py-3 text-white gradient-brand font-bold rounded-xl shadow-lg transition text-sm">
-                    Publicar no Feed
-                </button>
+                <!-- Bottom Social Toolbar (Add Image + Submit) -->
+                <div class="pt-3 border-t border-brand-pastel/30 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-2">
+                        <input type="file" id="job-image-input" accept="image/*" onchange="handleJobImageUpload(event)" class="hidden">
+                        <button type="button" onclick="document.getElementById('job-image-input').click()" class="px-3 py-2 rounded-xl bg-brand-offwhite hover:bg-brand-lightPink text-brand-deep text-xs font-bold flex items-center gap-1.5 transition" title="Adicionar foto ou banner da vaga">
+                            <i class="fa-regular fa-image text-blue-600 text-sm"></i> Adicionar Foto
+                        </button>
+                    </div>
+
+                    <button type="submit" class="px-6 py-2.5 text-white gradient-brand hover:opacity-95 font-bold rounded-full shadow-lg transition text-xs">
+                        Publicar
+                    </button>
+                </div>
             </form>
         </div>
     </div>
@@ -964,9 +1047,13 @@
 
     <!-- JAVASCRIPT APP LOGIC -->
     <script>
+        const OFFICIAL_EMAIL = "ofuturoimporta1@gmail.com";
+        const OFFICIAL_INSTAGRAM = "https://instagram.com/ofuturoimporta";
+
         // System Data Initialization with localStorage Backup
         let currentUser = JSON.parse(localStorage.getItem('ofi_current_user')) || null;
         let systemStats = JSON.parse(localStorage.getItem('ofi_stats')) || { visits: 148, applies: 42 };
+        let currentPostImageBase64 = "";
         
         let usersLog = JSON.parse(localStorage.getItem('ofi_users_log')) || [
             { name: "Administrador / Criador", email: "Ofu7ur01mp0r74", type: "admin", idNumber: "000.000.000-00", action: "Acesso ao Painel Geral", date: "06/11/2026 09:30" },
@@ -977,15 +1064,33 @@
         let tempRegisteredCandidate = null;
 
         const brazilCitiesByState = {
-            "SP": ["São Paulo", "Campinas", "Guarulhos", "São Bernardo do Campo", "Santo André", "Osasco", "Ribeirão Preto", "Sorocaba", "Santos", "Bauru"],
-            "RJ": ["Rio de Janeiro", "Niterói", "Duque de Caxias", "Nova Iguaçu", "São Gonçalo", "Petrópolis"],
-            "MG": ["Belo Horizonte", "Uberlândia", "Contagem", "Juiz de Fora", "Betim", "Montes Claros"],
+            "AC": ["Rio Branco", "Cruzeiro do Sul"],
+            "AL": ["Maceió", "Arapiraca"],
+            "AP": ["Macapá", "Santana"],
+            "AM": ["Manaus", "Parintins"],
             "BA": ["Salvador", "Feira de Santana", "Vitória da Conquista", "Camaçari", "Juazeiro"],
-            "RS": ["Porto Alegre", "Caxias do Sul", "Canoas", "Pelotas", "Santa Maria"],
-            "PR": ["Curitiba", "Londrina", "Maringá", "Ponta Grossa", "Cascavel"],
-            "PE": ["Recife", "Jaboatão dos Guararapes", "Olinda", "Caruaru"],
             "CE": ["Fortaleza", "Caucaia", "Juazeiro do Norte", "Sobral"],
             "DF": ["Brasília", "Taguatinga", "Ceilândia", "Águas Claras"],
+            "ES": ["Vitória", "Vila Velha", "Serra", "Cariacica"],
+            "GO": ["Goiânia", "Aparecida de Goiânia", "Anápolis"],
+            "MA": ["São Luís", "Imperatriz"],
+            "MT": ["Cuiabá", "Várzea Grande", "Rondonópolis"],
+            "MS": ["Campo Grande", "Dourados"],
+            "MG": ["Belo Horizonte", "Uberlândia", "Contagem", "Juiz de Fora", "Betim", "Montes Claros"],
+            "PA": ["Belém", "Ananindeua", "Santarém"],
+            "PB": ["João Pessoa", "Campina Grande"],
+            "PR": ["Curitiba", "Londrina", "Maringá", "Ponta Grossa", "Cascavel"],
+            "PE": ["Recife", "Jaboatão dos Guararapes", "Olinda", "Caruaru"],
+            "PI": ["Teresina", "Parnaíba"],
+            "RJ": ["Rio de Janeiro", "Piraí", "Volta Redonda", "Barra Mansa", "Resende", "Niterói", "Duque de Caxias", "Nova Iguaçu", "São Gonçalo", "Petrópolis"],
+            "RN": ["Natal", "Mossoró"],
+            "RS": ["Porto Alegre", "Caxias do Sul", "Canoas", "Pelotas", "Santa Maria"],
+            "RO": ["Porto Velho", "Ji-Paraná"],
+            "RR": ["Boa Vista"],
+            "SC": ["Florianópolis", "Joinville", "Blumenau", "São José"],
+            "SP": ["São Paulo", "Campinas", "Guarulhos", "São Bernardo do Campo", "Santo André", "Osasco", "Ribeirão Preto", "Sorocaba", "Santos", "Bauru"],
+            "SE": ["Aracaju", "Nossa Senhora do Socorro"],
+            "TO": ["Palmas", "Araguaína"],
             "Remoto": ["Nacional / Remoto"]
         };
 
@@ -994,34 +1099,46 @@
                 id: 1,
                 title: "Assistente Administrativo Júnior",
                 company: "Grupo Horizonte",
+                authorRole: "Recursos Humanos & Recrutamento",
                 authorType: "empresa",
                 state: "SP",
                 city: "São Paulo",
                 modality: "Presencial",
                 level: "Júnior",
                 salary: "R$ 2.400 / mês",
-                description: "Estamos contratando Assistente Administrativo para integrar nosso time! Principais funções: apoio no faturamento, atendimento ao cliente, organização de arquivos digitais e elaboração de relatórios.",
+                urgent: true,
+                image: "",
+                description: "Estamos contratando Assistente Administrativo para integrar nosso time!\n\nPrincipais funções:\n• Apoio no faturamento e emissão de notas;\n• Atendimento humanizado ao cliente;\n• Organização de arquivos digitais e elaboração de relatórios.\n\nBenefícios: Vale-transporte, Vale-refeição e Plano de Saúde.",
                 whatsapp: "11988887777",
                 contactEmail: "vagas@grupohorizonte.com.br",
                 allowPlatform: true,
                 likes: 18,
+                likedByMe: false,
+                comments: [
+                    { author: "Carlos Eduardo", text: "Excelente oportunidade! Acabei de enviar meu currículo pela plataforma.", time: "Há 1h" }
+                ],
                 date: "Há 2 horas"
             },
             {
                 id: 2,
                 title: "Desenvolvedor Front-End React",
                 company: "Conecta Tech Brasil",
+                authorRole: "Tech Recruiting",
                 authorType: "empresa",
                 state: "Remoto",
                 city: "Nacional / Remoto",
                 modality: "Remoto",
                 level: "Júnior",
                 salary: "R$ 3.900 / mês",
-                description: "Oportunidade 100% Home Office para novos talentos da programação! Buscamos profissionais proativos com domínio de HTML5, Tailwind CSS e JavaScript/React.",
+                urgent: false,
+                image: "",
+                description: "Oportunidade 100% Home Office para novos talentos da programação!\n\nBuscamos profissionais proativos com domínio de HTML5, Tailwind CSS e JavaScript/React para atuar em projetos de impacto social em todo o Brasil.",
                 whatsapp: "11977776666",
                 contactEmail: "tech@conectabrasil.com.br",
                 allowPlatform: true,
                 likes: 34,
+                likedByMe: false,
+                comments: [],
                 date: "Há 5 horas"
             }
         ];
@@ -1037,6 +1154,19 @@
         // Increment visit count
         systemStats.visits += 1;
         localStorage.setItem('ofi_stats', JSON.stringify(systemStats));
+
+        function normalizeText(str = "") {
+            return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+        }
+
+        function copyContactEmail() {
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(OFFICIAL_EMAIL);
+                showToast(`E-mail ${OFFICIAL_EMAIL} copiado!`);
+            } else {
+                showToast(`E-mail oficial: ${OFFICIAL_EMAIL}`);
+            }
+        }
 
         // --- NAVIGATION ---
         function switchTab(tabId) {
@@ -1070,8 +1200,27 @@
             menu.classList.toggle('flex');
         }
 
-        function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
+        function openModal(id) {
+            if (id === 'post-job-modal' && currentUser) {
+                document.getElementById('modal-author-name').innerText = currentUser.name;
+                document.getElementById('modal-author-avatar').innerText = currentUser.name.charAt(0).toUpperCase();
+            }
+            document.getElementById(id).classList.remove('hidden');
+        }
+
         function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+
+        function openPostModalWithFocus(mode) {
+            openModal('post-job-modal');
+            if (mode === 'image') {
+                setTimeout(() => document.getElementById('job-image-input').click(), 150);
+            } else if (mode === 'urgent') {
+                document.getElementById('job-urgent-input').checked = true;
+                setTimeout(() => document.getElementById('job-title-input').focus(), 100);
+            } else {
+                setTimeout(() => document.getElementById('job-desc-input').focus(), 100);
+            }
+        }
 
         function showToast(message, type = 'success') {
             const container = document.getElementById('toast-container');
@@ -1081,6 +1230,31 @@
             toast.innerHTML = `<i class="fa-solid ${type === 'success' ? 'fa-circle-check text-brand-pastel' : 'fa-triangle-exclamation'}"></i> ${message}`;
             container.appendChild(toast);
             setTimeout(() => { toast.remove(); }, 3500);
+        }
+
+        // --- IMAGE UPLOAD FOR JOB POST ---
+        function handleJobImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            if (file.size > 2 * 1024 * 1024) {
+                showToast("Escolha uma imagem de até 2MB.", "error");
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                currentPostImageBase64 = e.target.result;
+                document.getElementById('job-image-preview').src = currentPostImageBase64;
+                document.getElementById('job-image-preview-wrapper').classList.remove('hidden');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function removeJobImage() {
+            currentPostImageBase64 = "";
+            document.getElementById('job-image-input').value = "";
+            document.getElementById('job-image-preview-wrapper').classList.add('hidden');
         }
 
         // --- MASKS ---
@@ -1103,7 +1277,7 @@
 
         function maskPhone(i) {
             let v = i.value.replace(/\D/g, "");
-            v = v.replace(/^(\d{2})(\d)/g, "($1) $2");
+            v = v.replace(/^(\d{2})(\d)/, "($1) $2");
             v = v.replace(/(\d)(\d{4})$/, "$1-$2");
             i.value = v;
         }
@@ -1251,6 +1425,7 @@
                 document.getElementById('user-name-display').innerText = currentUser.name;
                 document.getElementById('user-badge').innerText = currentUser.type.toUpperCase();
                 document.getElementById('user-avatar').innerText = currentUser.name.charAt(0).toUpperCase();
+                document.getElementById('composer-avatar').innerText = currentUser.name.charAt(0).toUpperCase();
 
                 if (currentUser.type === 'admin' || currentUser.type === 'empresa') {
                     postBtn.classList.remove('hidden');
@@ -1276,16 +1451,17 @@
                 adminNav.classList.add('hidden');
                 mobileAdminNav.classList.add('hidden');
             }
+            renderJobs(jobsData);
         }
 
-        // --- LINKEDIN STYLE JOBS FEED RENDER ---
+        // --- LINKEDIN / FACEBOOK STYLE JOBS FEED RENDER ---
         function renderJobs(jobsToRender) {
             const container = document.getElementById('jobs-container');
             const countBadge = document.getElementById('job-count-badge');
             const noJobsMsg = document.getElementById('no-jobs-msg');
 
             container.innerHTML = '';
-            countBadge.innerText = `${jobsToRender.length} vaga(s)`;
+            countBadge.innerText = `${jobsToRender.length} publicação(ões)`;
 
             if (jobsToRender.length === 0) {
                 noJobsMsg.classList.remove('hidden');
@@ -1295,7 +1471,7 @@
             }
 
             jobsToRender.forEach(job => {
-                const card = document.createElement('div');
+                const card = document.createElement('article');
                 card.className = "bg-white rounded-3xl border border-brand-pastel/40 shadow-sm hover:shadow-md transition overflow-hidden";
                 
                 const waNumber = job.whatsapp ? job.whatsapp.replace(/\D/g, '') : '';
@@ -1306,63 +1482,138 @@
                 const mailUrl = `mailto:${job.contactEmail}?subject=${mailSubject}`;
 
                 const isAdmin = currentUser && currentUser.type === 'admin';
+                const commentsList = job.comments || [];
+
+                const isLongText = job.description && job.description.length > 240;
+                const shortDesc = isLongText ? job.description.slice(0, 240) + "..." : job.description;
+
+                const commentsHtml = commentsList.map(c => `
+                    <div class="flex items-start gap-2.5 bg-brand-offwhite/80 p-3 rounded-2xl">
+                        <div class="w-7 h-7 rounded-full bg-brand-deep text-white font-bold text-[10px] flex items-center justify-center flex-shrink-0">
+                            ${c.author.charAt(0).toUpperCase()}
+                        </div>
+                        <div class="flex-grow">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-extrabold text-brand-plum">${c.author}</span>
+                                <span class="text-[10px] text-slate-400">${c.time}</span>
+                            </div>
+                            <p class="text-xs text-slate-700 mt-0.5">${c.text}</p>
+                        </div>
+                    </div>
+                `).join('');
 
                 card.innerHTML = `
-                    <div class="p-5 pb-3 flex items-center justify-between border-b border-brand-pastel/20">
+                    <!-- Post Header -->
+                    <div class="p-5 pb-3 flex items-start justify-between">
                         <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-2xl gradient-brand text-white font-black flex items-center justify-center shadow-md">
+                            <div class="w-12 h-12 rounded-2xl gradient-brand text-white font-black flex items-center justify-center text-base shadow-md flex-shrink-0">
                                 <i class="fa-solid ${job.authorType === 'admin' ? 'fa-shield-halved' : 'fa-building'}"></i>
                             </div>
                             <div>
-                                <div class="flex items-center gap-2">
-                                    <h4 class="text-sm font-extrabold text-brand-plum">${job.company}</h4>
-                                    ${job.authorType === 'admin' ? '<span class="text-[9px] bg-amber-100 text-amber-900 font-black px-2 py-0.5 rounded">OFICIAL ADMIN</span>' : '<span class="text-[9px] bg-brand-lightPink text-brand-deep font-black px-2 py-0.5 rounded">PARCEIRA VERIFICADA</span>'}
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <h4 class="text-sm font-extrabold text-brand-plum hover:underline cursor-pointer">${job.company}</h4>
+                                    ${job.authorType === 'admin'
+                                        ? '<span class="text-[9px] bg-amber-100 text-amber-900 font-black px-2 py-0.5 rounded-full"><i class="fa-solid fa-circle-check mr-0.5"></i>OFICIAL</span>'
+                                        : '<span class="text-[9px] bg-brand-lightPink text-brand-deep font-black px-2 py-0.5 rounded-full"><i class="fa-solid fa-circle-check mr-0.5"></i>EMPRESA VERIFICADA</span>'}
+                                    ${job.urgent ? '<span class="text-[9px] bg-red-100 text-red-700 font-black px-2 py-0.5 rounded-full"><i class="fa-solid fa-bolt mr-0.5"></i>URGENTE</span>' : ''}
                                 </div>
-                                <p class="text-[11px] text-slate-400 font-medium">${job.city} (${job.state}) • ${job.date}</p>
+                                <p class="text-[11px] text-slate-500 font-medium">${job.authorRole || 'Recrutamento & Seleção'}</p>
+                                <p class="text-[10px] text-slate-400 flex items-center gap-1 mt-0.5">
+                                    <span>${job.date}</span> • <span>${job.city} (${job.state})</span> • <i class="fa-solid fa-earth-americas"></i>
+                                </p>
                             </div>
                         </div>
-                        ${isAdmin ? `<button onclick="deleteJob(${job.id})" class="text-xs text-red-500 font-bold hover:underline"><i class="fa-solid fa-trash mr-1"></i>Excluir</button>` : ''}
+                        ${isAdmin ? `<button onclick="deleteJob(${job.id})" title="Excluir publicação" class="w-8 h-8 rounded-full hover:bg-red-50 text-slate-400 hover:text-red-500 flex items-center justify-center transition"><i class="fa-solid fa-trash text-xs"></i></button>` : ''}
                     </div>
 
-                    <div class="p-6 space-y-4">
-                        <div>
-                            <span class="text-[10px] font-black uppercase tracking-widest text-brand-vibrant bg-brand-lightPink px-3 py-1 rounded-full">
-                                ${job.modality} • ${job.level}
-                            </span>
-                            <h3 class="text-xl font-black text-brand-plum mt-2">${job.title}</h3>
-                            <p class="text-xs font-extrabold text-emerald-600 mt-1"><i class="fa-solid fa-money-bill-wave mr-1"></i>${job.salary || 'Salário a combinar'}</p>
-                        </div>
-
-                        <p class="text-xs text-slate-700 leading-relaxed whitespace-pre-line">${job.description}</p>
+                    <!-- Social Post Caption -->
+                    <div class="px-5 pb-4">
+                        <p id="desc-${job.id}" class="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line">${shortDesc}</p>
+                        ${isLongText ? `<button onclick="toggleFullDesc(${job.id}, this)" class="text-xs font-bold text-brand-vibrant hover:underline mt-1">...ver mais</button>` : ''}
                     </div>
 
-                    <div class="bg-brand-offwhite p-4 border-t border-brand-pastel/30 flex flex-wrap items-center justify-between gap-3">
-                        <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-                            <button onclick="likeJob(${job.id}, this)" class="flex items-center gap-1.5 text-brand-vibrant hover:text-brand-deep transition">
-                                <i class="fa-regular fa-thumbs-up"></i> <span>${job.likes || 0}</span>
-                            </button>
-                            <span>•</span>
-                            <span>Canais diretos de envio:</span>
+                    <!-- Optional Uploaded Post Image -->
+                    ${job.image ? `
+                        <div class="w-full bg-slate-100 border-y border-brand-pastel/20">
+                            <img src="${job.image}" alt="${job.title}" class="w-full max-h-[420px] object-cover">
+                        </div>
+                    ` : ''}
+
+                    <!-- Embedded Job Attachment Card -->
+                    <div class="mx-5 mb-4 p-4 rounded-2xl bg-brand-offwhite border border-brand-pastel/50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1">
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <span class="text-[10px] font-black uppercase tracking-wider text-brand-vibrant bg-white px-2.5 py-0.5 rounded-full border border-brand-pastel/40">
+                                    ${job.modality}
+                                </span>
+                                <span class="text-[10px] font-bold text-slate-600 bg-white px-2.5 py-0.5 rounded-full border border-brand-pastel/40">
+                                    ${job.level}
+                                </span>
+                            </div>
+                            <h3 class="text-base sm:text-lg font-black text-brand-plum pt-1">${job.title}</h3>
+                            <p class="text-xs font-extrabold text-emerald-600">
+                                <i class="fa-solid fa-money-bill-wave mr-1"></i>${job.salary || 'Salário a combinar'}
+                            </p>
                         </div>
 
-                        <div class="flex flex-wrap items-center gap-2">
+                        <!-- Direct Apply Action Buttons -->
+                        <div class="flex flex-wrap items-center gap-2 flex-shrink-0">
                             ${job.allowPlatform ? `
-                                <button onclick="openApplyModal('${job.title}')" class="px-4 py-2 bg-brand-deep hover:bg-brand-vibrant text-white text-xs font-bold rounded-xl shadow transition flex items-center gap-1.5">
-                                    <i class="fa-solid fa-paper-plane"></i> Candidatar na Plataforma
+                                <button onclick="openApplyModal('${job.title}')" class="px-4 py-2.5 bg-brand-deep hover:bg-brand-vibrant text-white text-xs font-bold rounded-full shadow transition flex items-center gap-1.5">
+                                    <i class="fa-solid fa-paper-plane"></i> Candidatar-se
                                 </button>
                             ` : ''}
 
                             ${job.whatsapp ? `
-                                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shadow transition flex items-center gap-1.5">
-                                    <i class="fa-brands fa-whatsapp"></i> Enviar pelo WhatsApp
+                                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-full shadow transition flex items-center gap-1.5">
+                                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
                                 </a>
                             ` : ''}
 
                             ${job.contactEmail ? `
-                                <a href="${mailUrl}" class="px-4 py-2 bg-slate-800 hover:bg-black text-white text-xs font-bold rounded-xl shadow transition flex items-center gap-1.5">
-                                    <i class="fa-solid fa-envelope"></i> E-mail
+                                <a href="${mailUrl}" class="px-3.5 py-2.5 bg-white hover:bg-slate-100 text-brand-plum border border-brand-pastel text-xs font-bold rounded-full transition flex items-center gap-1.5">
+                                    <i class="fa-solid fa-envelope text-brand-vibrant"></i> E-mail
                                 </a>
                             ` : ''}
+                        </div>
+                    </div>
+
+                    <!-- Social Counters Row -->
+                    <div class="px-5 py-2 flex items-center justify-between text-[11px] text-slate-500 border-t border-brand-pastel/20">
+                        <div class="flex items-center gap-1.5">
+                            <span class="w-4 h-4 rounded-full gradient-brand text-white flex items-center justify-center text-[9px]">
+                                <i class="fa-solid fa-thumbs-up"></i>
+                            </span>
+                            <span id="likes-count-${job.id}" class="font-semibold">${job.likes || 0} curtidas</span>
+                        </div>
+                        <button onclick="toggleCommentsSection(${job.id})" class="hover:underline font-semibold">
+                            <span id="comments-count-${job.id}">${commentsList.length}</span> comentário(s)
+                        </button>
+                    </div>
+
+                    <!-- Social Action Bar -->
+                    <div class="px-3 py-1.5 border-t border-brand-pastel/20 grid grid-cols-3 gap-1">
+                        <button onclick="likeJob(${job.id})" id="like-btn-${job.id}" class="py-2 rounded-xl hover:bg-brand-offwhite text-xs font-bold flex items-center justify-center gap-2 transition ${job.likedByMe ? 'text-brand-vibrant' : 'text-slate-600'}">
+                            <i class="${job.likedByMe ? 'fa-solid' : 'fa-regular'} fa-thumbs-up text-sm"></i> Curtir
+                        </button>
+                        <button onclick="toggleCommentsSection(${job.id})" class="py-2 rounded-xl hover:bg-brand-offwhite text-xs font-bold text-slate-600 flex items-center justify-center gap-2 transition">
+                            <i class="fa-regular fa-comment-dots text-sm"></i> Comentar
+                        </button>
+                        <button onclick="shareJob(${job.id})" class="py-2 rounded-xl hover:bg-brand-offwhite text-xs font-bold text-slate-600 flex items-center justify-center gap-2 transition">
+                            <i class="fa-solid fa-share text-sm"></i> Compartilhar
+                        </button>
+                    </div>
+
+                    <!-- Expandable Comments Section -->
+                    <div id="comments-box-${job.id}" class="hidden px-5 py-4 bg-brand-offwhite/40 border-t border-brand-pastel/20 space-y-3">
+                        <form onsubmit="addComment(event, ${job.id})" class="flex items-center gap-2">
+                            <input type="text" id="comment-input-${job.id}" required placeholder="Adicione um comentário ou dúvida sobre a vaga..." class="w-full px-4 py-2 bg-white border border-brand-pastel/50 rounded-full text-xs outline-none focus:ring-2 focus:ring-brand-vibrant">
+                            <button type="submit" class="px-4 py-2 bg-brand-vibrant hover:bg-brand-deep text-white text-xs font-bold rounded-full transition">
+                                Enviar
+                            </button>
+                        </form>
+                        <div id="comments-list-${job.id}" class="space-y-2">
+                            ${commentsHtml}
                         </div>
                     </div>
                 `;
@@ -1370,13 +1621,85 @@
             });
         }
 
-        function likeJob(id, btn) {
+        function toggleFullDesc(id, btn) {
             const job = jobsData.find(j => j.id === id);
-            if (job) {
+            const p = document.getElementById(`desc-${id}`);
+            if (!job || !p) return;
+
+            if (btn.innerText.includes('ver mais')) {
+                p.innerText = job.description;
+                btn.innerText = 'ver menos';
+            } else {
+                p.innerText = job.description.slice(0, 240) + "...";
+                btn.innerText = '...ver mais';
+            }
+        }
+
+        function likeJob(id) {
+            const job = jobsData.find(j => j.id === id);
+            if (!job) return;
+
+            if (job.likedByMe) {
+                job.likes = Math.max(0, (job.likes || 1) - 1);
+                job.likedByMe = false;
+            } else {
                 job.likes = (job.likes || 0) + 1;
-                localStorage.setItem('ofi_jobs', JSON.stringify(jobsData));
-                btn.querySelector('span').innerText = job.likes;
-                showToast("Você curtiu esta vaga!");
+                job.likedByMe = true;
+                showToast("Você curtiu esta publicação!");
+            }
+
+            localStorage.setItem('ofi_jobs', JSON.stringify(jobsData));
+            document.getElementById(`likes-count-${id}`).innerText = `${job.likes} curtidas`;
+            const btn = document.getElementById(`like-btn-${id}`);
+            if (job.likedByMe) {
+                btn.classList.remove('text-slate-600');
+                btn.classList.add('text-brand-vibrant');
+                btn.querySelector('i').classList.replace('fa-regular', 'fa-solid');
+            } else {
+                btn.classList.add('text-slate-600');
+                btn.classList.remove('text-brand-vibrant');
+                btn.querySelector('i').classList.replace('fa-solid', 'fa-regular');
+            }
+        }
+
+        function toggleCommentsSection(id) {
+            const box = document.getElementById(`comments-box-${id}`);
+            box.classList.toggle('hidden');
+            if (!box.classList.contains('hidden')) {
+                document.getElementById(`comment-input-${id}`).focus();
+            }
+        }
+
+        function addComment(e, id) {
+            e.preventDefault();
+            const input = document.getElementById(`comment-input-${id}`);
+            const text = input.value.trim();
+            if (!text) return;
+
+            const job = jobsData.find(j => j.id === id);
+            if (!job) return;
+
+            if (!job.comments) job.comments = [];
+            const authorName = currentUser ? currentUser.name : "Visitante";
+            job.comments.unshift({ author: authorName, text, time: "Agora mesmo" });
+
+            localStorage.setItem('ofi_jobs', JSON.stringify(jobsData));
+            input.value = "";
+            renderJobs(jobsData);
+            document.getElementById(`comments-box-${id}`).classList.remove('hidden');
+            showToast("Comentário publicado!");
+        }
+
+        function shareJob(id) {
+            const job = jobsData.find(j => j.id === id);
+            if (!job) return;
+
+            const shareText = `Confira esta vaga no O Futuro Importa! 🚀\n\n*${job.title}* - ${job.company}\nLocal: ${job.city} (${job.state}) • ${job.modality}\nInstagram: @ofuturoimporta\n\nAcesse: ${window.location.href}`;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(shareText);
+                showToast("Resumo e link da vaga copiados para compartilhar!");
+            } else {
+                window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
             }
         }
 
@@ -1388,15 +1711,15 @@
         }
 
         function filterJobs() {
-            const keyword = document.getElementById('filter-keyword').value.toLowerCase();
+            const keyword = normalizeText(document.getElementById('filter-keyword').value);
             const state = document.getElementById('filter-state').value;
             const city = document.getElementById('filter-city').value;
             const modality = document.getElementById('filter-modality').value;
 
             const filtered = jobsData.filter(job => {
-                const matchKeyword = job.title.toLowerCase().includes(keyword) || 
-                                     job.company.toLowerCase().includes(keyword) || 
-                                     job.description.toLowerCase().includes(keyword);
+                const matchKeyword = normalizeText(job.title).includes(keyword) || 
+                                     normalizeText(job.company).includes(keyword) || 
+                                     normalizeText(job.description).includes(keyword);
                 const matchState = state === '' || job.state === state;
                 const matchCity = city === '' || job.city === city;
                 const matchModality = modality === '' || job.modality === modality;
@@ -1444,17 +1767,22 @@
                 id: Date.now(),
                 title: document.getElementById('job-title-input').value,
                 company: currentUser.name,
+                authorRole: currentUser.type === 'admin' ? 'Administração Oficial' : 'Empresa Parceira',
                 authorType: currentUser.type,
                 state: document.getElementById('job-state-input').value,
                 city: document.getElementById('job-city-input').value,
                 modality: document.getElementById('job-modality-input').value,
                 level: document.getElementById('job-level-input').value,
                 salary: document.getElementById('job-salary-input').value,
+                urgent: document.getElementById('job-urgent-input').checked,
+                image: currentPostImageBase64,
                 description: document.getElementById('job-desc-input').value,
                 whatsapp: document.getElementById('job-whatsapp-input').value,
                 contactEmail: document.getElementById('job-contact-email-input').value,
                 allowPlatform: document.getElementById('job-allow-platform').checked,
                 likes: 0,
+                likedByMe: false,
+                comments: [],
                 date: "Agora mesmo"
             };
 
@@ -1464,6 +1792,7 @@
             closeModal('post-job-modal');
             showToast("Vaga publicada no feed com sucesso!");
             e.target.reset();
+            removeJobImage();
         }
 
         // --- APPLY MODAL & QUIZ ---
@@ -1491,8 +1820,8 @@
             const matAns = document.getElementById('quiz-mat').value;
             const logAns = document.getElementById('quiz-log').value;
 
-            if (ptAns === 'errado' || matAns === 'errado' || logAns === 'errado') {
-                showToast("Atenção: Alguma resposta da triagem incorreta. Reveja suas respostas.", "error");
+            if (ptAns !== 'certo' || matAns !== 'certo' || logAns !== 'certo') {
+                showToast("Atenção: Há resposta incorreta na triagem. Revise suas escolhas.", "error");
                 return;
             }
 
@@ -1576,7 +1905,7 @@
             container.innerHTML = '';
             coursesData.forEach(c => {
                 const card = document.createElement('div');
-                card.className = "bg-white p-6 rounded-2xl border border-brand-pastel/40 shadow-sm flex flex-col justify-between";
+                card.className = "h-full bg-white p-6 rounded-2xl border border-brand-pastel/40 shadow-sm flex flex-col justify-between";
                 card.innerHTML = `
                     <div>
                         <div class="flex justify-between items-start mb-3">
